@@ -1,0 +1,711 @@
+     1→- generic
+     2→  - generic
+     3→    - banner "Announcement"
+     4→      - paragraph
+     5→        - StaticText "🌞 Free Solar Consultation. Switch to Solar & Save Up to 70% on Electricity Bills!"
+     6→      - link "Book Now" [ref=e17]
+     7→      - button "Dismiss announcement" [ref=e18]
+     8→    - navigation "Main navigation" [ref=e2]
+     9→      - link "Select Solar Energy - Home" [ref=e19]
+    10→        - image "Select Solar Energy Logo"
+    11→        - StaticText "Select Solar"
+    12→        - StaticText "ENERGY"
+    13→      - link "Home" [ref=e20]
+    14→        - StaticText "Home"
+    15→      - link "Services" [ref=e21]
+    16→      - link "Why Us" [ref=e22]
+    17→      - link "Calculator" [ref=e23]
+    18→      - link "Process" [ref=e24]
+    19→      - link "Projects" [ref=e25]
+    20→      - link "FAQ" [ref=e26]
+    21→      - link "Contact" [ref=e27]
+    22→      - link "Get Free Consultation" [ref=e28]
+    23→      - link "Call us at +92 332 4567775" [ref=e29]
+    24→  - main
+    25→    - region "Hero section" [ref=e3]
+    26→      - generic
+    27→        - image "Solar energy installation by Select Solar Energy"
+    28→      - generic
+    29→        - StaticText "#1 Solar Energy Partner in Lahore"
+    30→        - heading "Power Your Future with Smart Solar Energy" [level=1, ref=e41]
+    31→          - StaticText "Power Your Future with Smart Solar Energy"
+    32→        - paragraph
+    33→          - StaticText "Reduce electricity bills with reliable solar solutions for homes and businesses across Lahore. From consultation to installation, we help you transition to clean energy with confidence."
+    34→        - link "Get Free Consultation" [ref=e90]
+    35→        - link "Call Now" [ref=e91]
+    36→        - generic
+    37→          - paragraph
+    38→            - StaticText "Clean Energy Starts Here"
+    39→          - paragraph
+    40→            - StaticText "Switch to solar and save up to 70% on electricity bills"
+    41→          - StaticText "Serving Lahore & Beyond"
+    42→        - StaticText "0+"
+    43→        - StaticText "Installations"
+    44→        - StaticText "0%"
+    45→        - StaticText "Client Satisfaction"
+    46→        - StaticText "0MW+"
+    47→        - StaticText "Capacity Installed"
+    48→        - StaticText "0"
+    49→        - StaticText "Years Experience"
+    50→    - region "OurSolarSolutions" [ref=e4]
+    51→      - generic
+    52→        - StaticText "WHAT WE OFFER"
+    53→        - heading "OurSolarSolutions" [level=2, ref=e42]
+    54→          - StaticText "OurSolarSolutions"
+    55→        - paragraph
+    56→          - StaticText "Comprehensive solar energy services tailored for every need"
+    57→        - list "Solar energy services"
+    58→          - listitem [level=1]
+    59→            - article "Residential Solar" [ref=e123]
+    60→              - heading "Residential Solar" [level=3, ref=e169]
+    61→              - paragraph
+    62→                - StaticText "Customized solar solutions for homes of all sizes. Reduce your monthly electricity bills and enjoy energy independence."
+    63→              - list "Key features"
+    64→                - listitem [level=2]
+    65→                  - StaticText "Custom System Design"
+    66→                - listitem [level=2]
+    67→                  - StaticText "Net Metering"
+    68→                - listitem [level=2]
+    69→                  - StaticText "Battery Backup"
+    70→              - link "Learn more about Residential Solar" [ref=e170]
+    71→                - StaticText "Learn More"
+    72→              - generic
+    73→                - image "Residential Solar - solar energy solution"
+    74→          - listitem [level=1]
+    75→            - article "Commercial Solar" [ref=e124]
+    76→              - heading "Commercial Solar" [level=3, ref=e171]
+    77→              - paragraph
+    78→                - StaticText "Scalable solar installations for offices, shops, and commercial buildings. Maximize ROI with clean energy."
+    79→              - list "Key features"
+    80→                - listitem [level=2]
+    81→                  - StaticText "ROI Optimization"
+    82→                - listitem [level=2]
+    83→                  - StaticText "Peak Load Management"
+    84→                - listitem [level=2]
+    85→                  - StaticText "Grid Integration"
+    86→              - link "Learn more about Commercial Solar" [ref=e172]
+    87→                - StaticText "Learn More"
+    88→              - generic
+    89→                - image "Commercial Solar - solar energy solution"
+    90→          - listitem [level=1]
+    91→            - article "Industrial Solar" [ref=e125]
+    92→              - heading "Industrial Solar" [level=3, ref=e173]
+    93→              - paragraph
+    94→                - StaticText "Large-scale solar solutions for factories and industrial facilities. Cut operational costs with sustainable energy."
+    95→              - list "Key features"
+    96→                - listitem [level=2]
+    97→                  - StaticText "Megawatt Scale"
+    98→                - listitem [level=2]
+    99→                  - StaticText "Load Optimization"
+   100→                - listitem [level=2]
+   101→                  - StaticText "Green Certification"
+   102→              - link "Learn more about Industrial Solar" [ref=e174]
+   103→                - StaticText "Learn More"
+   104→              - generic
+   105→                - image "Industrial Solar - solar energy solution"
+   106→          - listitem [level=1]
+   107→            - article "Hybrid Systems" [ref=e126]
+   108→              - heading "Hybrid Systems" [level=3, ref=e175]
+   109→              - paragraph
+   110→                - StaticText "Best of both worlds: grid-tied with battery backup. Stay powered during outages while saving on bills."
+   111→              - list "Key features"
+   112→                - listitem [level=2]
+   113→                  - StaticText "Grid + Battery"
+   114→                - listitem [level=2]
+   115→                  - StaticText "Auto Switching"
+   116→                - listitem [level=2]
+   117→                  - StaticText "Uninterrupted Power"
+   118→              - link "Learn more about Hybrid Systems" [ref=e176]
+   119→                - StaticText "Learn More"
+   120→              - generic
+   121→                - image "Hybrid Systems - solar energy solution"
+   122→          - listitem [level=1]
+   123→            - article "On Grid Systems" [ref=e127]
+   124→              - heading "On Grid Systems" [level=3, ref=e177]
+   125→              - paragraph
+   126→                - StaticText "Connect to the national grid and sell excess electricity through net metering. Maximum savings guaranteed."
+   127→              - list "Key features"
+   128→                - listitem [level=2]
+   129→                  - StaticText "Net Metering"
+   130→                - listitem [level=2]
+   131→                  - StaticText "Zero Export Option"
+   132→                - listitem [level=2]
+   133→                  - StaticText "Grid Synchronization"
+   134→              - link "Learn more about On Grid Systems" [ref=e178]
+   135→                - StaticText "Learn More"
+   136→              - generic
+   137→                - image "On Grid Systems - solar energy solution"
+   138→          - listitem [level=1]
+   139→            - article "Off Grid Systems" [ref=e128]
+   140→              - heading "Off Grid Systems" [level=3, ref=e179]
+   141→              - paragraph
+   142→                - StaticText "Complete energy independence for remote locations. Standalone solar with battery storage for anywhere, anytime power."
+   143→              - list "Key features"
+   144→                - listitem [level=2]
+   145→                  - StaticText "Full Independence"
+   146→                - listitem [level=2]
+   147→                  - StaticText "Battery Storage"
+   148→                - listitem [level=2]
+   149→                  - StaticText "Remote Monitoring"
+   150→              - link "Learn more about Off Grid Systems" [ref=e180]
+   151→                - StaticText "Learn More"
+   152→              - generic
+   153→                - image "Off Grid Systems - solar energy solution"
+   154→          - listitem [level=1]
+   155→            - article "Solar Inverters" [ref=e129]
+   156→              - heading "Solar Inverters" [level=3, ref=e181]
+   157→              - paragraph
+   158→                - StaticText "Premium quality inverters from leading brands. Efficient DC to AC conversion for optimal energy output."
+   159→              - list "Key features"
+   160→                - listitem [level=2]
+   161→                  - StaticText "Tier 1 Brands"
+   162→                - listitem [level=2]
+   163→                  - StaticText "Smart Monitoring"
+   164→                - listitem [level=2]
+   165→                  - StaticText "Warranty Support"
+   166→              - link "Learn more about Solar Inverters" [ref=e182]
+   167→                - StaticText "Learn More"
+   168→              - generic
+   169→                - image "Solar Inverters - solar energy solution"
+   170→          - listitem [level=1]
+   171→            - article "Net Metering" [ref=e130]
+   172→              - heading "Net Metering" [level=3, ref=e183]
+   173→              - paragraph
+   174→                - StaticText "Get your solar system connected to the grid and earn credits for surplus electricity. Complete paperwork assistance."
+   175→              - list "Key features"
+   176→                - listitem [level=2]
+   177→                  - StaticText "NEPRA Registration"
+   178→                - listitem [level=2]
+   179→                  - StaticText "Monthly Credits"
+   180→                - listitem [level=2]
+   181→                  - StaticText "Full Documentation"
+   182→              - link "Learn more about Net Metering" [ref=e184]
+   183→                - StaticText "Learn More"
+   184→              - generic
+   185→                - image "Net Metering - solar energy solution"
+   186→          - listitem [level=1]
+   187→            - article "Battery Backup" [ref=e131]
+   188→              - heading "Battery Backup" [level=3, ref=e185]
+   189→              - paragraph
+   190→                - StaticText "Advanced lithium battery solutions for reliable power storage. Keep your home and business running during load shedding."
+   191→              - list "Key features"
+   192→                - listitem [level=2]
+   193→                  - StaticText "Lithium Technology"
+   194→                - listitem [level=2]
+   195→                  - StaticText "Long Lifespan"
+   196→                - listitem [level=2]
+   197→                  - StaticText "Smart BMS"
+   198→              - link "Learn more about Battery Backup" [ref=e186]
+   199→                - StaticText "Learn More"
+   200→              - generic
+   201→                - image "Battery Backup - solar energy solution"
+   202→          - listitem [level=1]
+   203→            - article "Maintenance & Repair" [ref=e132]
+   204→              - heading "Maintenance & Repair" [level=3, ref=e187]
+   205→              - paragraph
+   206→                - StaticText "Regular maintenance and prompt repair services to keep your solar system performing at peak efficiency."
+   207→              - list "Key features"
+   208→                - listitem [level=2]
+   209→                  - StaticText "Annual Maintenance"
+   210→                - listitem [level=2]
+   211→                  - StaticText "Emergency Repair"
+   212→                - listitem [level=2]
+   213→                  - StaticText "Performance Audit"
+   214→              - link "Learn more about Maintenance & Repair" [ref=e188]
+   215→                - StaticText "Learn More"
+   216→              - generic
+   217→                - image "Maintenance & Repair - solar energy solution"
+   218→    - region "Why ChooseSelect Solar Energy?" [ref=e5]
+   219→      - generic
+   220→        - StaticText "WHY US"
+   221→        - heading "Why ChooseSelect Solar Energy?" [level=2, ref=e43]
+   222→          - StaticText "Why ChooseSelect Solar Energy?"
+   223→        - paragraph
+   224→          - StaticText "Your trusted partner for reliable, efficient, and cost-effective solar solutions"
+   225→        - list "Reasons to choose Select Solar Energy"
+   226→          - listitem [level=1]
+   227→            - article "Professional Installation" [ref=e133]
+   228→              - heading "Professional Installation" [level=3, ref=e189]
+   229→              - paragraph
+   230→                - StaticText "Certified technicians with extensive experience in solar system design and installation."
+   231→          - listitem [level=1]
+   232→            - article "Quality Products" [ref=e134]
+   233→              - heading "Quality Products" [level=3, ref=e190]
+   234→              - paragraph
+   235→                - StaticText "We use only Tier-1 solar panels and equipment from globally recognized manufacturers."
+   236→          - listitem [level=1]
+   237→            - article "Customized Solutions" [ref=e135]
+   238→              - heading "Customized Solutions" [level=3, ref=e191]
+   239→              - paragraph
+   240→                - StaticText "Every system is tailored to your specific energy needs, roof structure, and budget."
+   241→          - listitem [level=1]
+   242→            - article "Transparent Pricing" [ref=e136]
+   243→              - heading "Transparent Pricing" [level=3, ref=e192]
+   244→              - paragraph
+   245→                - StaticText "No hidden costs. Detailed quotations with complete breakdown of all components and services."
+   246→          - listitem [level=1]
+   247→            - article "Experienced Team" [ref=e137]
+   248→              - heading "Experienced Team" [level=3, ref=e193]
+   249→              - paragraph
+   250→                - StaticText "Our skilled engineers and installers bring years of hands-on solar expertise to every project."
+   251→          - listitem [level=1]
+   252→            - article "After-Sales Support" [ref=e138]
+   253→              - heading "After-Sales Support" [level=3, ref=e194]
+   254→              - paragraph
+   255→                - StaticText "Dedicated support team available for maintenance, troubleshooting, and system optimization."
+   256→          - listitem [level=1]
+   257→            - article "Fast Response" [ref=e139]
+   258→              - heading "Fast Response" [level=3, ref=e195]
+   259→              - paragraph
+   260→                - StaticText "Quick turnaround from consultation to installation. We value your time and deliver on schedule."
+   261→          - listitem [level=1]
+   262→            - article "Energy Savings" [ref=e140]
+   263→              - heading "Energy Savings" [level=3, ref=e196]
+   264→              - paragraph
+   265→                - StaticText "Properly designed systems that maximize your return on investment and reduce electricity costs."
+   266→    - generic
+   267→      - StaticText "SAVINGS CALCULATOR"
+   268→      - heading "Calculate YourSolar Savings" [level=2, ref=e44]
+   269→        - StaticText "Calculate YourSolar Savings"
+   270→      - paragraph
+   271→        - StaticText "See how much you can save with solar energy. Enter your details below for an instant estimate."
+   272→      - heading "Your Electricity Details" [level=3, ref=e45]
+   273→      - paragraph
+   274→        - StaticText "Fill in your current electricity information to calculate potential savings."
+   275→      - LabelText
+   276→        - StaticText "Monthly Electricity Bill (PKR)"
+   277→      - generic
+   278→        - StaticText "Rs."
+   279→        - spinbutton "Monthly Electricity Bill (PKR)" [ref=e92]
+   280→      - LabelText
+   281→        - StaticText "Estimated Monthly Units (kWh)"
+   282→        - StaticText "(optional)"
+   283→      - generic
+   284→        - spinbutton "Estimated Monthly Units (kWh) (optional)" [ref=e93]
+   285→        - StaticText "kWh"
+   286→      - paragraph
+   287→        - StaticText "Leave empty to auto-calculate from your bill amount"
+   288→      - LabelText
+   289→        - StaticText "Property Type"
+   290→      - combobox "Property Type" [expanded=false, ref=e46]: Residential
+   291→        - generic [ref=e94] clickable [onclick]
+   292→          - StaticText "Residential"
+   293→      - button "Calculate Savings" [ref=e47]
+   294→      - heading "Your Savings Estimate" [level=3, ref=e95]
+   295→      - paragraph
+   296→        - StaticText "Fill in your electricity details and hit Calculate Savings to see your personalized solar savings breakdown."
+   297→    - region "How WeWork" [ref=e6]
+   298→      - generic
+   299→        - StaticText "OUR PROCESS"
+   300→        - heading "How WeWork" [level=2, ref=e48]
+   301→          - StaticText "How WeWork"
+   302→        - paragraph
+   303→          - StaticText "From consultation to activation, a seamless solar journey"
+   304→        - list "Our solar installation process"
+   305→          - generic
+   306→            - listitem "Step 01: Free Consultation" [level=1, ref=e141]
+   307→            - generic
+   308→              - StaticText "Step 01"
+   309→            - heading "Free Consultation" [level=3, ref=e142]
+   310→            - paragraph
+   311→              - StaticText "We assess your energy needs, roof condition, and budget to recommend the ideal solar solution."
+   312→            - listitem "Step 02: System Design" [level=1, ref=e143]
+   313→            - generic
+   314→              - StaticText "Step 02"
+   315→            - heading "System Design" [level=3, ref=e144]
+   316→            - paragraph
+   317→              - StaticText "Our engineers design a customized solar system optimized for maximum energy production and savings."
+   318→            - listitem "Step 03: Professional Installation" [level=1, ref=e145]
+   319→            - generic
+   320→              - StaticText "Step 03"
+   321→            - heading "Professional Installation" [level=3, ref=e146]
+   322→            - paragraph
+   323→              - StaticText "Our certified team installs your solar system with precision, following all safety and quality standards."
+   324→            - listitem "Step 04: Net Metering & Activation" [level=1, ref=e147]
+   325→            - generic
+   326→              - StaticText "Step 04"
+   327→            - heading "Net Metering & Activation" [level=3, ref=e148]
+   328→            - paragraph
+   329→              - StaticText "We handle all paperwork and grid connection, getting your system activated and generating savings."
+   330→    - region "Benefits ofSolar Energy" [ref=e7]
+   331→      - generic
+   332→        - StaticText "BENEFITS"
+   333→        - heading "Benefits ofSolar Energy" [level=2, ref=e49]
+   334→          - StaticText "Benefits ofSolar Energy"
+   335→        - paragraph
+   336→          - StaticText "Discover why thousands are making the switch to clean, affordable power"
+   337→        - generic
+   338→          - image "Residential solar panel installation on a modern home"
+   339→          - paragraph
+   340→            - StaticText "Save Up to 70%"
+   341→          - paragraph
+   342→            - StaticText "on your electricity bills"
+   343→        - list "Benefits of solar energy"
+   344→          - heading "Why Go Solar?" [level=3, ref=e96]
+   345→          - paragraph
+   346→            - StaticText "Solar energy offers financial, environmental, and energy security benefits"
+   347→          - listitem "Reduce Electricity Bills" [level=1, ref=e97]
+   348→            - heading "Reduce Electricity Bills" [level=3, ref=e149]
+   349→            - paragraph
+   350→              - StaticText "Save up to 70% on your monthly electricity costs with a properly sized solar system."
+   351→          - listitem "Energy Independence" [level=1, ref=e98]
+   352→            - heading "Energy Independence" [level=3, ref=e150]
+   353→            - paragraph
+   354→              - StaticText "Break free from rising utility rates and unpredictable load shedding schedules."
+   355→          - listitem "Clean & Green Energy" [level=1, ref=e99]
+   356→            - heading "Clean & Green Energy" [level=3, ref=e151]
+   357→            - paragraph
+   358→              - StaticText "Reduce your carbon footprint and contribute to a cleaner, healthier Pakistan."
+   359→          - listitem "Increase Property Value" [level=1, ref=e100]
+   360→            - heading "Increase Property Value" [level=3, ref=e152]
+   361→            - paragraph
+   362→              - StaticText "Solar-equipped properties command higher resale values and attract quality tenants."
+   363→          - listitem "Backup Power" [level=1, ref=e101]
+   364→            - heading "Backup Power" [level=3, ref=e153]
+   365→            - paragraph
+   366→              - StaticText "Stay powered during grid outages with integrated battery storage solutions."
+   367→          - listitem "Government Incentives" [level=1, ref=e102]
+   368→            - heading "Government Incentives" [level=3, ref=e154]
+   369→            - paragraph
+   370→              - StaticText "Benefit from tax incentives and net metering programs that enhance your savings."
+   371→    - heading "FeaturedProjects" [level=2, ref=e30]
+   372→      - StaticText "FeaturedProjects"
+   373→    - paragraph
+   374→      - StaticText "Explore our recent solar installations across Lahore"
+   375→    - button "All" [ref=e31]
+   376→    - button "Residential" [ref=e32]
+   377→    - button "Commercial" [ref=e33]
+   378→    - button "Industrial" [ref=e34]
+   379→    - generic [ref=e35] clickable [cursor:pointer, onclick]
+   380→      - generic
+   381→        - image "Residential Villa, DHA Phase 5"
+   382→        - StaticText "Residential"
+   383→        - generic
+   384→          - heading "Residential Villa, DHA Phase 5" [level=3, ref=e155]
+   385→          - generic
+   386→            - StaticText "10 kW On-Grid"
+   387→            - StaticText "Rs. 45,000/month"
+   388→    - generic [ref=e36] clickable [cursor:pointer, onclick]
+   389→      - generic
+   390→        - image "Commercial Plaza, Gulberg"
+   391→        - StaticText "Commercial"
+   392→        - generic
+   393→          - heading "Commercial Plaza, Gulberg" [level=3, ref=e156]
+   394→          - generic
+   395→            - StaticText "50 kW Hybrid"
+   396→            - StaticText "Rs. 280,000/month"
+   397→    - generic [ref=e37] clickable [cursor:pointer, onclick]
+   398→      - generic
+   399→        - image "Textile Factory, Faisalabad Road"
+   400→        - StaticText "Industrial"
+   401→        - generic
+   402→          - heading "Textile Factory, Faisalabad Road" [level=3, ref=e157]
+   403→          - generic
+   404→            - StaticText "200 kW On-Grid"
+   405→            - StaticText "Rs. 1,200,000/month"
+   406→    - generic [ref=e38] clickable [cursor:pointer, onclick]
+   407→      - generic
+   408→        - image "School Campus, Johar Town"
+   409→        - StaticText "Commercial"
+   410→        - generic
+   411→          - heading "School Campus, Johar Town" [level=3, ref=e158]
+   412→          - generic
+   413→            - StaticText "30 kW Hybrid"
+   414→            - StaticText "Rs. 150,000/month"
+   415→    - generic [ref=e39] clickable [cursor:pointer, onclick]
+   416→      - generic
+   417→        - image "Farmhouse, Raiwind"
+   418→        - StaticText "Residential"
+   419→        - generic
+   420→          - heading "Farmhouse, Raiwind" [level=3, ref=e159]
+   421→          - generic
+   422→            - StaticText "15 kW Off-Grid"
+   423→            - StaticText "Rs. 60,000/month"
+   424→    - generic [ref=e40] clickable [cursor:pointer, onclick]
+   425→      - generic
+   426→        - image "Hospital, Model Town"
+   427→        - StaticText "Commercial"
+   428→        - generic
+   429→          - heading "Hospital, Model Town" [level=3, ref=e160]
+   430→          - generic
+   431→            - StaticText "100 kW Hybrid"
+   432→            - StaticText "Rs. 550,000/month"
+   433→    - link "View All Projects" [ref=e50]
+   434→    - generic
+   435→      - generic
+   436→      - generic
+   437→        - heading "What OurClientsSay" [level=2, ref=e51]
+   438→          - StaticText "What OurClientsSay"
+   439→        - paragraph
+   440→          - StaticText "Real feedback from our solar energy customers across Lahore"
+   441→        - StaticText "5.0 Rating"
+   442→        - StaticText "on Google"
+   443→        - generic
+   444→          - region "Customer testimonials" [ref=e103]
+   445→            - group "Testimonial 1 of 6"
+   446→              - StaticText "Verified"
+   447→              - blockquote
+   448→                - StaticText "Main apni ghar ki electricity bill se bohat pareshan tha, har mahine 35-40 hazar aati thi. Select Solar ne 10kW system lagaya aur ab meri bill almost zero hai. Net metering bhi unhone khud karwayi. Team bohat professional thi aur 3 din mein kaam khatam ho gaya. Alhamdulillah bohat satisfied hoon."
+   449→              - paragraph
+   450→                - StaticText "Chaudhry Rashid Ahmed"
+   451→              - paragraph
+   452→                - StaticText "Homeowner, DHA Phase 6, Lahore"
+   453→            - group "Testimonial 2 of 6"
+   454→              - StaticText "Verified"
+   455→              - blockquote
+   456→                - StaticText "Humari factory ki monthly bill 8-9 lakh tak jati thi. Select Solar ne 100kW commercial system install kiya aur ab hum monthly 5-6 lakh save kar rahe hain. Inhone net metering bhi set kar di aur system ab 8 mahine se flawlessly chal raha hai. Best investment for any business in Lahore."
+   457→              - paragraph
+   458→                - StaticText "Syed Farhan Abbas"
+   459→              - paragraph
+   460→                - StaticText "CEO, Abbas Textiles, Gulberg"
+   461→            - group "Testimonial 3 of 6"
+   462→              - StaticText "Verified"
+   463→              - blockquote
+   464→                - StaticText "Clinic mein load shedding ke wajah se patients ko bohat problem hoti thi. Select Solar ne hybrid system suggest kiya with battery backup. Ab bijli jati bhi hai toh patient care mein koi disruption nahi hota. Unka after-sales support bohat acha hai, ek baar chhota sa issue tha toh same day resolve kar diya."
+   465→              - paragraph
+   466→                - StaticText "Dr. Ayesha Mahmood"
+   467→              - paragraph
+   468→                - StaticText "Owner, Mahmood Clinic, Johar Town"
+   469→            - group "Testimonial 4 of 6"
+   470→              - StaticText "Verified"
+   471→              - blockquote
+   472→                - StaticText "Dhoondhte dhoondhte Select Solar mili aur bohat acha experience raha. Inhone ghar ka survey ki, proper calculation dikhayi aur exactly wahi system lagaya jo chahiye tha. Koi cheez hidden nahi thi, transparent pricing thi. 7kW on-grid system lagwaya hai aur bill 28 hazar se 3 hazar pe aa gayi hai."
+   473→              - paragraph
+   474→                - StaticText "Malik Irfan Ali"
+   475→              - paragraph
+   476→                - StaticText "Homeowner, Bahria Town, Lahore"
+   477→            - group "Testimonial 5 of 6"
+   478→              - StaticText "Verified"
+   479→              - blockquote
+   480→                - StaticText "Industrial solar system lagwana tha lekin bohat companies se baat ki sab different budgets bata rahi thi. Select Solar ne site visit karke detailed proposal di with complete breakdown. 200kW system lagwaya aur ab monthly 12 lakh plus ki savings ho rahi hai. Quality panels use kiye hain aur team bhi experienced hai."
+   481→              - paragraph
+   482→                - StaticText "Khalid Mehmood"
+   483→              - paragraph
+   484→                - StaticText "Operations Manager, Pak Plastics, Faisalabad Road"
+   485→            - group "Testimonial 6 of 6"
+   486→              - StaticText "Verified"
+   487→              - blockquote
+   488→                - StaticText "School mein electricity ka bohat kharcha tha. Select Solar ne 30kW system install kiya aur ab hum wo paise students ke liye use kar sakte hain. Parents bhi impress hain ke school solar energy use kar raha hai. Summer mein AC bhi freely chal sakte hain ab. Highly recommended for schools and institutions!"
+   489→              - paragraph
+   490→                - StaticText "Sobia Shahid"
+   491→              - paragraph
+   492→                - StaticText "Principal, Bright Stars Academy, Model Town"
+   493→          - button "Previous testimonial" [ref=e104]
+   494→          - tablist "Testimonial slides"
+   495→            - tab "Go to testimonial 1" [selected, ref=e161]
+   496→            - tab "Go to testimonial 2" [ref=e162]
+   497→            - tab "Go to testimonial 3" [ref=e163]
+   498→            - tab "Go to testimonial 4" [ref=e164]
+   499→            - tab "Go to testimonial 5" [ref=e165]
+   500→            - tab "Go to testimonial 6" [ref=e166]
+   501→          - button "Next testimonial" [ref=e105]
+   502→          - button "Pause auto-play" [ref=e106]
+   503→            - StaticText "⏸ Paused, hover to pause"
+   504→    - generic
+   505→      - generic
+   506→      - generic
+   507→        - StaticText "Got Questions?"
+   508→        - heading "Frequently AskedQuestions" [level=2, ref=e52]
+   509→          - StaticText "Frequently AskedQuestions"
+   510→        - paragraph
+   511→          - StaticText "Everything you need to know about going solar"
+   512→        - heading "How much does a solar system cost in Pakistan?" [level=3, ref=e53]
+   513→          - button "How much does a solar system cost in Pakistan?" [expanded=false, ref=e107]
+   514→            - StaticText "How much does a solar system cost in Pakistan?"
+   515→        - heading "How much can I save with solar energy?" [level=3, ref=e54]
+   516→          - button "How much can I save with solar energy?" [expanded=false, ref=e108]
+   517→            - StaticText "How much can I save with solar energy?"
+   518→        - heading "What is net metering and how does it work?" [level=3, ref=e55]
+   519→          - button "What is net metering and how does it work?" [expanded=false, ref=e109]
+   520→            - StaticText "What is net metering and how does it work?"
+   521→        - heading "How long does installation take?" [level=3, ref=e56]
+   522→          - button "How long does installation take?" [expanded=false, ref=e110]
+   523→            - StaticText "How long does installation take?"
+   524→        - heading "What warranty do you provide?" [level=3, ref=e57]
+   525→          - button "What warranty do you provide?" [expanded=false, ref=e111]
+   526→            - StaticText "What warranty do you provide?"
+   527→        - heading "Do solar panels work during load shedding?" [level=3, ref=e58]
+   528→          - button "Do solar panels work during load shedding?" [expanded=false, ref=e112]
+   529→            - StaticText "Do solar panels work during load shedding?"
+   530→        - heading "What maintenance does a solar system require?" [level=3, ref=e59]
+   531→          - button "What maintenance does a solar system require?" [expanded=false, ref=e113]
+   532→            - StaticText "What maintenance does a solar system require?"
+   533→        - heading "Can I expand my solar system later?" [level=3, ref=e60]
+   534→          - button "Can I expand my solar system later?" [expanded=false, ref=e114]
+   535→            - StaticText "Can I expand my solar system later?"
+   536→        - heading "Still have questions?" [level=3, ref=e61]
+   537→        - paragraph
+   538→          - StaticText "Our solar experts are here to help you find the perfect solution."
+   539→        - link "Contact Us Today" [ref=e62]
+   540→    - region "Areas WeServe" [ref=e8]
+   541→      - generic
+   542→        - StaticText "COVERAGE"
+   543→        - heading "Areas WeServe" [level=2, ref=e63]
+   544→          - StaticText "Areas WeServe"
+   545→        - paragraph
+   546→          - StaticText "Providing solar solutions across Lahore and surrounding areas"
+   547→        - list "Service areas"
+   548→          - listitem [level=1]
+   549→            - StaticText "Lahore"
+   550→          - listitem [level=1]
+   551→            - StaticText "DHA Lahore"
+   552→          - listitem [level=1]
+   553→            - StaticText "Gulberg"
+   554→          - listitem [level=1]
+   555→            - StaticText "Model Town"
+   556→          - listitem [level=1]
+   557→            - StaticText "Johar Town"
+   558→          - listitem [level=1]
+   559→            - StaticText "Bahria Town"
+   560→          - listitem [level=1]
+   561→            - StaticText "Ichhra"
+   562→          - listitem [level=1]
+   563→            - StaticText "Garden Town"
+   564→          - listitem [level=1]
+   565→            - StaticText "Cantt"
+   566→          - listitem [level=1]
+   567→            - StaticText "Faisal Town"
+   568→          - listitem [level=1]
+   569→            - StaticText "Allama Iqbal Town"
+   570→          - listitem [level=1]
+   571→            - StaticText "Wapda Town"
+   572→          - listitem [level=1]
+   573→            - StaticText "Valencia Town"
+   574→          - listitem [level=1]
+   575→            - StaticText "Raiwind"
+   576→          - listitem [level=1]
+   577→            - StaticText "Muridke"
+   578→          - listitem [level=1]
+   579→            - StaticText "Kasur"
+   580→          - listitem [level=1]
+   581→            - StaticText "Sheikhupura"
+   582→        - paragraph
+   583→          - StaticText "Don't see your area? Contact us, we may still be able to help!"
+   584→        - generic
+   585→          - heading "Shama Road" [level=3, ref=e167]
+   586→          - paragraph
+   587→            - StaticText "Lahore, Pakistan"
+   588→          - link "Open our location in Google Maps" [ref=e168]
+   589→            - StaticText "View on Google Maps"
+   590→    - generic
+   591→      - generic
+   592→      - generic
+   593→        - StaticText "Get In Touch"
+   594→        - heading "Get YourFree Solar Consultation" [level=2, ref=e64]
+   595→          - StaticText "Get YourFree Solar Consultation"
+   596→        - paragraph
+   597→          - StaticText "Take the first step towards clean, affordable energy"
+   598→        - heading "Send Us a Message" [level=3, ref=e65]
+   599→        - form
+   600→          - LabelText
+   601→            - StaticText "Full Name"
+   602→            - StaticText "*"
+   603→          - textbox "Full Name *" [ref=e115]
+   604→          - LabelText
+   605→            - StaticText "Phone Number"
+   606→            - StaticText "*"
+   607→          - textbox "Phone Number *" [ref=e116]
+   608→          - LabelText
+   609→            - StaticText "Email Address"
+   610→            - StaticText "*"
+   611→          - textbox "Email Address *" [ref=e117]
+   612→          - LabelText
+   613→            - StaticText "Property Type"
+   614→            - StaticText "*"
+   615→          - combobox [expanded=false, ref=e118]: Select property type
+   616→            - StaticText "Select property type"
+   617→          - LabelText
+   618→            - StaticText "Message"
+   619→          - textbox "Message" [ref=e119]
+   620→          - button "Send via WhatsApp" [ref=e120]
+   621→        - heading "Contact Information" [level=3, ref=e66]
+   622→        - link "Our Office Shama Road, Ichhra, Lahore, Pakistan" [ref=e67]
+   623→          - paragraph
+   624→            - StaticText "Our Office"
+   625→          - paragraph
+   626→            - StaticText "Shama Road, Ichhra, Lahore, Pakistan"
+   627→        - link "Phone +92 332 4567775" [ref=e68]
+   628→          - paragraph
+   629→            - StaticText "Phone"
+   630→          - paragraph
+   631→            - StaticText "+92 332 4567775"
+   632→        - link "Email info@selectsolarenergy.com" [ref=e69]
+   633→          - paragraph
+   634→            - StaticText "Email"
+   635→          - paragraph
+   636→            - StaticText "info@selectsolarenergy.com"
+   637→        - paragraph
+   638→          - StaticText "Business Hours"
+   639→        - paragraph
+   640→          - StaticText "Mon - Sat: 10:00 AM - 6:00 PM"
+   641→        - link "WhatsApp" [ref=e70]
+   642→        - link "Call Now" [ref=e71]
+   643→        - link "Get Directions" [ref=e72]
+   644→        - Iframe "Select Solar Energy Location" [ref=e121]
+   645→    - generic
+   646→      - generic
+   647→        - generic
+   648→      - heading "Ready to Switch toSolar?" [level=2, ref=e73]
+   649→        - StaticText "Ready to Switch toSolar?"
+   650→      - paragraph
+   651→        - StaticText "Join hundreds of satisfied customers saving money with clean energy"
+   652→      - link "Get Free Consultation" [ref=e74]
+   653→      - link "Call Now" [ref=e75]
+   654→      - paragraph
+   655→        - StaticText "1100+ installations • 99% client satisfaction • 6 years experience"
+   656→  - contentinfo
+   657→    - link "Select Solar Energy Logo Select Solar ENERGY" [ref=e9]
+   658→      - image "Select Solar Energy Logo"
+   659→      - StaticText "Select Solar"
+   660→      - StaticText "ENERGY"
+   661→    - paragraph
+   662→      - StaticText "Power Your Future with Smart Solar Energy. From consultation to installation, we help you transition to clean energy with confidence. Trusted by hundreds of homeowners and businesses across Lahore."
+   663→    - link "Follow us on Facebook" [ref=e10]
+   664→    - link "Follow us on Instagram" [ref=e11]
+   665→    - link "Chat with us on WhatsApp" [ref=e12]
+   666→    - heading "QUICK LINKS" [level=3, ref=e13]
+   667→    - list
+   668→      - listitem [level=1]
+   669→        - link "About Us" [ref=e76]
+   670→      - listitem [level=1]
+   671→        - link "Our Process" [ref=e77]
+   672→      - listitem [level=1]
+   673→        - link "Projects" [ref=e78]
+   674→      - listitem [level=1]
+   675→        - link "FAQ" [ref=e79]
+   676→      - listitem [level=1]
+   677→        - link "Contact" [ref=e80]
+   678→    - heading "SERVICES" [level=3, ref=e14]
+   679→    - list
+   680→      - listitem [level=1]
+   681→        - link "Residential Solar" [ref=e81]
+   682→      - listitem [level=1]
+   683→        - link "Commercial Solar" [ref=e82]
+   684→      - listitem [level=1]
+   685→        - link "Industrial Solar" [ref=e83]
+   686→      - listitem [level=1]
+   687→        - link "Net Metering" [ref=e84]
+   688→      - listitem [level=1]
+   689→        - link "Hybrid Systems" [ref=e85]
+   690→      - listitem [level=1]
+   691→        - link "Battery Solutions" [ref=e86]
+   692→    - heading "CONTACT US" [level=3, ref=e15]
+   693→    - list
+   694→      - listitem [level=1]
+   695→        - link "Shama Road, Ichhra, Lahore, Pakistan" [ref=e87]
+   696→      - listitem [level=1]
+   697→        - link "+92 332 4567775" [ref=e88]
+   698→      - listitem [level=1]
+   699→        - link "info@selectsolarenergy.com" [ref=e89]
+   700→      - listitem [level=1]
+   701→        - StaticText "Mon - Sat: 10:00 AM - 6:00 PM"
+   702→    - link "Chat on WhatsApp" [ref=e16]
+   703→    - paragraph
+   704→      - StaticText "© 2026Select Solar Energy. All rights reserved."
+   705→    - paragraph
+   706→      - StaticText "Powering a sustainable future with solar energy"
+   707→  - region "Notifications (F8)" [ref=e1]
+   708→    - list
+   709→  - button "Open Next.js Dev Tools" [expanded=false, ref=e122]
+   710→    - image
+   711→  - alert
